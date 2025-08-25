@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conjugaison - Résultats</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">Conjugaison Française</h1>
+                <a href="index.html" class="back-button">← Nouvelle recherche</a>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="verb-header">
+                <h2 id="verb-title" class="verb-title">Verbe</h2>
+                <div class="verb-info">
+                    <span id="verb-group" class="verb-group"></span>
+                    <span id="verb-translation" class="verb-translation"></span>
+                </div>
+            </div>
+
+            <div class="conjugation-container">
+                <aside class="tense-sidebar">
+                    <h3>Temps et Modes</h3>
+                    <nav class="tense-nav">
+                        <button class="tense-btn active" data-tense="indicatif">Indicatif</button>
+                        <button class="tense-btn" data-tense="subjonctif">Subjonctif</button>
+                        <button class="tense-btn" data-tense="conditionnel">Conditionnel</button>
+                        <button class="tense-btn" data-tense="imperatif">Impératif</button>
+                        <button class="tense-btn" data-tense="participe">Participe</button>
+                        <button class="tense-btn" data-tense="infinitif">Infinitif</button>
+                        <button class="tense-btn" data-tense="gerondif">Gérondif</button>
+                    </nav>
+                </aside>
+
+                <div class="conjugation-content">
+                    <div id="conjugation-display" class="conjugation-display">
+                        <div class="loading">Chargement de la conjugaison...</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-again">
+                <a href="index.html" class="search-again-btn">Rechercher un autre verbe</a>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Conjugaison Française. Conjugaison complète pour tous les verbes.</p>
+        </footer>
+    </div>
+
+    <script src="scripts/app.js" type="module"></script>
+    <script src="scripts/conjugation.js" type="module"></script>
+</body>
+</html>

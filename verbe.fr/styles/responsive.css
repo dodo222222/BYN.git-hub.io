@@ -1,0 +1,338 @@
+/* Responsive Design - Mobile First Approach */
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    
+    .title {
+        font-size: 1.8rem;
+    }
+    
+    .subtitle {
+        font-size: 1rem;
+    }
+    
+    .main-content {
+        padding: 20px;
+        border-radius: 15px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .search-box {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+    
+    #verb-search {
+        padding: 15px;
+        font-size: 1rem;
+    }
+    
+    .search-btn {
+        padding: 15px;
+        border-radius: 0 0 15px 15px;
+    }
+    
+    .verb-chips {
+        justify-content: center;
+    }
+    
+    .verb-chip {
+        padding: 10px 15px;
+        font-size: 0.8rem;
+    }
+    
+    .conjugation-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .tense-sidebar {
+        order: 2;
+    }
+    
+    .conjugation-content {
+        order: 1;
+        min-height: auto;
+    }
+    
+    .tense-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .tense-btn {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .verb-title {
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    .verb-info {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .conjugation-table {
+        font-size: 0.9rem;
+    }
+    
+    .conjugation-table th,
+    .conjugation-table td {
+        padding: 8px 10px;
+    }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .title {
+        font-size: 2rem;
+    }
+    
+    .main-content {
+        padding: 30px;
+    }
+    
+    .search-box {
+        flex-direction: row;
+    }
+    
+    .search-btn {
+        border-radius: 0 50px 50px 0;
+    }
+    
+    .verb-chips {
+        justify-content: flex-start;
+    }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+    .title {
+        font-size: 2.2rem;
+    }
+    
+    .conjugation-container {
+        grid-template-columns: 200px 1fr;
+    }
+    
+    .tense-nav {
+        flex-direction: column;
+    }
+    
+    .verb-info {
+        flex-direction: row;
+    }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+    .title {
+        font-size: 2.5rem;
+    }
+    
+    .conjugation-container {
+        grid-template-columns: 250px 1fr;
+    }
+    
+    .main-content {
+        padding: 40px;
+    }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+    .container {
+        max-width: 1200px;
+    }
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .search-icon {
+        font-size: 1.4rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .container {
+        padding: 0;
+        max-width: none;
+    }
+    
+    .header, .footer, .search-container, .tense-sidebar, .search-again {
+        display: none;
+    }
+    
+    .main-content {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+    }
+    
+    .conjugation-container {
+        display: block;
+    }
+    
+    .conjugation-display {
+        page-break-inside: avoid;
+    }
+    
+    .conjugation-table {
+        width: 100%;
+    }
+    
+    .verb-title {
+        color: black !important;
+        font-size: 1.5rem;
+    }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .verb-chip:hover,
+    .search-again-btn:hover,
+    .tense-btn:hover {
+        transform: none !important;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .main-content {
+        background: #2d3748;
+        color: #e2e8f0;
+    }
+    
+    .search-box {
+        background: #4a5568;
+    }
+    
+    #verb-search {
+        background: transparent;
+        color: #e2e8f0;
+    }
+    
+    .info-section {
+        background: #4a5568;
+    }
+    
+    .suggestions-container {
+        background: #2d3748;
+        color: #e2e8f0;
+    }
+    
+    .suggestion-item {
+        border-bottom-color: #4a5568;
+    }
+    
+    .suggestion-item:hover {
+        background: #4a5568;
+    }
+    
+    .conjugation-table th {
+        background: #4a5568;
+        color: #e2e8f0;
+        border-bottom-color: #667eea;
+    }
+    
+    .conjugation-table td {
+        border-bottom-color: #4a5568;
+    }
+    
+    .conjugation-table tr:hover td {
+        background: #4a5568;
+    }
+    
+    .tense-sidebar {
+        background: #4a5568;
+    }
+    
+    .tense-btn:hover {
+        background: #667eea;
+        color: white;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .verb-chip,
+    .search-again-btn,
+    .tense-btn {
+        min-height: 44px; /* Minimum touch target size */
+        min-width: 44px;
+    }
+    
+    .suggestion-item {
+        padding: 20px;
+        min-height: 44px;
+    }
+}
+
+/* Landscape orientation for mobile */
+@media (max-width: 600px) and (orientation: landscape) {
+    .container {
+        padding: 10px;
+    }
+    
+    .main-content {
+        padding: 15px;
+    }
+    
+    .conjugation-container {
+        gap: 15px;
+    }
+    
+    .tense-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 320px) {
+    .title {
+        font-size: 1.5rem;
+    }
+    
+    .verb-title {
+        font-size: 1.5rem;
+    }
+    
+    .verb-chip {
+        padding: 8px 12px;
+        font-size: 0.7rem;
+    }
+    
+    .conjugation-table {
+        font-size: 0.8rem;
+    }
+}

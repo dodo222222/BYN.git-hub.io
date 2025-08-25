@@ -1,0 +1,220 @@
+{
+    "verbs": [
+        {
+            "infinitive": "aimer",
+            "conjugations": {
+                "indicatif": {
+                    "présent": {
+                        "je": "aime",
+                        "tu": "aimes",
+                        "il/elle/on": "aime",
+                        "nous": "aimons",
+                        "vous": "aimez",
+                        "ils/elles": "aiment"
+                    },
+                    "passé composé": {
+                        "je": "ai aimé",
+                        "tu": "as aimé",
+                        "il/elle/on": "a aimé",
+                        "nous": "avons aimé",
+                        "vous": "avez aimé",
+                        "ils/elles": "ont aimé"
+                    }
+                },
+                "subjonctif": {
+                    "présent": {
+                        "que je": "aime",
+                        "que tu": "aimes",
+                        "qu'il/elle/on": "aime",
+                        "que nous": "aimions",
+                        "que vous": "aimiez",
+                        "qu'ils/elles": "aiment"
+                    }
+                },
+                "conditionnel": {
+                    "présent": {
+                        "je": "aimerais",
+                        "tu": "aimerais",
+                        "il/elle/on": "aimerait",
+                        "nous": "aimerions",
+                        "vous": "aimeriez",
+                        "ils/elles": "aimeraient"
+                    }
+                },
+                "impératif": {
+                    "tu": "aime",
+                    "nous": "aimons",
+                    "vous": "aimez"
+                },
+                "participe": {
+                    "présent": "aimant",
+                    "passé": "aimé"
+                },
+                "infinitif": "aimer",
+                "gérondif": "en aimant"
+            }
+        },
+        {
+            "infinitive": "finir",
+            "conjugations": {
+                "indicatif": {
+                    "présent": {
+                        "je": "finis",
+                        "tu": "finis",
+                        "il/elle/on": "finit",
+                        "nous": "finissons",
+                        "vous": "finissez",
+                        "ils/elles": "finissent"
+                    },
+                    "passé composé": {
+                        "je": "ai fini",
+                        "tu": "as fini",
+                        "il/elle/on": "a fini",
+                        "nous": "avons fini",
+                        "vous": "avez fini",
+                        "ils/elles": "ont fini"
+                    }
+                },
+                "subjonctif": {
+                    "présent": {
+                        "que je": "finisse",
+                        "que tu": "finisses",
+                        "qu'il/elle/on": "finisse",
+                        "que nous": "finissions",
+                        "que vous": "finissiez",
+                        "qu'ils/elles": "finissent"
+                    }
+                },
+                "conditionnel": {
+                    "présent": {
+                        "je": "finirais",
+                        "tu": "finirais",
+                        "il/elle/on": "finirait",
+                        "nous": "finirions",
+                        "vous": "finiriez",
+                        "ils/elles": "finiraient"
+                    }
+                },
+                "impératif": {
+                    "tu": "finis",
+                    "nous": "finissons",
+                    "vous": "finissez"
+                },
+                "participe": {
+                    "présent": "finissant",
+                    "passé": "fini"
+                },
+                "infinitif": "finir",
+                "gérondif": "en finissant"
+            }
+        },
+        {
+            "infinitive": "aller",
+            "conjugations": {
+                "indicatif": {
+                    "présent": {
+                        "je": "vais",
+                        "tu": "vas",
+                        "il/elle/on": "va",
+                        "nous": "allons",
+                        "vous": "allez",
+                        "ils/elles": "vont"
+                    },
+                    "passé composé": {
+                        "je": "suis allé(e)",
+                        "tu": "es allé(e)",
+                        "il/elle/on": "est allé(e)",
+                        "nous": "sommes allé(e)s",
+                        "vous": "êtes allé(e)(s)",
+                        "ils/elles": "sont allé(e)s"
+                    }
+                },
+                "subjonctif": {
+                    "présent": {
+                        "que je": "aille",
+                        "que tu": "ailles",
+                        "qu'il/elle/on": "aille",
+                        "que nous": "allions",
+                        "que vous": "alliez",
+                        "qu'ils/elles": "aillent"
+                    }
+                },
+                "conditionnel": {
+                    "présent": {
+                        "je": "irais",
+                        "tu": "irais",
+                        "il/elle/on": "irait",
+                        "nous": "irions",
+                        "vous": "iriez",
+                        "ils/elles": "iraient"
+                    }
+                },
+                "impératif": {
+                    "tu": "va",
+                    "nous": "allons",
+                    "vous": "allez"
+                },
+                "participe": {
+                    "présent": "allant",
+                    "passé": "allé"
+                },
+                "infinitif": "aller",
+                "gérondif": "en allant"
+            }
+        },
+        {
+            "infinitive": "prendre",
+            "conjugations": {
+                "indicatif": {
+                    "présent": {
+                        "je": "prends",
+                        "tu": "prends",
+                        "il/elle/on": "prend",
+                        "nous": "prenons",
+                        "vous": "prenez",
+                        "ils/elles": "prennent"
+                    },
+                    "passé composé": {
+                        "je": "ai pris",
+                        "tu": "as pris",
+                        "il/elle/on": "a pris",
+                        "nous": "avons pris",
+                        "vous": "avez pris",
+                        "ils/elles": "ont pris"
+                    }
+                },
+                "subjonctif": {
+                    "présent": {
+                        "que je": "prenne",
+                        "que tu": "prennes",
+                        "qu'il/elle/on": "prenne",
+                        "que nous": "prenions",
+                        "que vous": "preniez",
+                        "qu'ils/elles": "prennent"
+                    }
+                },
+                "conditionnel": {
+                    "présent": {
+                        "je": "prendrais",
+                        "tu": "prendrais",
+                        "il/elle/on": "prendrait",
+                        "nous": "prendrions",
+                        "vous": "prendriez",
+                        "ils/elles": "prendraient"
+                    }
+                },
+                "impératif": {
+                    "tu": "prends",
+                    "nous": "prenons",
+                    "vous": "prenez"
+                },
+                "participe": {
+                    "présent": "prenant",
+                    "passé": "pris"
+                },
+                "infinitif": "prendre",
+                "gérondif": "en prenant"
+            }
+        }
+    ]
+}

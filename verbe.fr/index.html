@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conjugaison Française - Recherche de Verbes</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Conjugaison Française</h1>
+            <p class="subtitle">Trouvez la conjugaison complète de tous les verbes français</p>
+        </header>
+
+        <main class="main-content">
+            <div class="search-container">
+                <div class="search-box">
+                    <input 
+                        type="text" 
+                        id="verb-search" 
+                        placeholder="Entrez un verbe à l'infinitif (ex: aimer, aller, prendre...)" 
+                        autocomplete="off"
+                    >
+                    <button id="search-button" class="search-btn">
+                        <span class="search-icon">🔍</span>
+                    </button>
+                </div>
+                <div id="suggestions" class="suggestions-container"></div>
+            </div>
+
+            <div class="info-section">
+                <h2>Comment utiliser</h2>
+                <ul>
+                    <li>Tapez un verbe français à l'infinitif dans la barre de recherche</li>
+                    <li>Utilisez les suggestions pour corriger les fautes de frappe</li>
+                    <li>Obtenez la conjugaison complète à tous les temps et modes</li>
+                </ul>
+            </div>
+
+            <div class="featured-verbs">
+                <h2>Verbes populaires</h2>
+                <div class="verb-chips">
+                    <button class="verb-chip" data-verb="aimer">aimer</button>
+                    <button class="verb-chip" data-verb="aller">aller</button>
+                    <button class="verb-chip" data-verb="avoir">avoir</button>
+                    <button class="verb-chip" data-verb="être">être</button>
+                    <button class="verb-chip" data-verb="finir">finir</button>
+                    <button class="verb-chip" data-verb="prendre">prendre</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 Conjugaison Française. Tous les verbes de la langue française.</p>
+        </footer>
+    </div>
+
+    <script src="scripts/app.js" type="module"></script>
+    <script src="scripts/search.js" type="module"></script>
+    <script src="scripts/suggestions.js" type="module"></script>
+</body>
+</html>
